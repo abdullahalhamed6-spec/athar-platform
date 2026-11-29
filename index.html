@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عضيد | قانونك كامل.. في مكان واحد</title>
+<meta name="description" content="عضيد نظام التشغيل القانوني للمملكة: بحث في التشريعات والسوابق السعودية، مراجعة وصياغة العقود، إدارة الفرق، والتوقيع الإلكتروني في منصة واحدة.">
+<meta name="theme-color" content="#2B313B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2B313B; --ink-deep:#1F252E; --gold:#B89658; --gold-light:#D9C08E;
+  --bronze:#7A6233; --cream:#F6F3EE; --paper:#FFFFFF; --muted:#646E7B;
+  --line:#E4DED2; --emerald:#0E6B5C; --shadow:0 18px 50px rgba(31,37,46,.09);
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);
+  background:var(--cream);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+.skip{position:absolute;right:-9999px;top:0;background:var(--gold);color:#fff;padding:10px 16px;z-index:100}
+.skip:focus{right:12px;top:12px}
+
+/* topbar */
+.top{position:sticky;top:0;z-index:50;background:rgba(246,243,238,.9);
+  backdrop-filter:blur(14px);border-bottom:1px solid rgba(228,222,210,.8)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:20px}
+.brand .mark{width:40px;height:40px;flex:none}
+.brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);line-height:1.2;margin-top:-3px}
+.nav{display:flex;gap:22px;font-size:14px;color:var(--muted);font-weight:500}
+.nav a:hover{color:var(--gold)}
+.cta-top{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;
+  border-radius:11px;padding:11px 18px;font-weight:600;font-size:14px;cursor:pointer;transition:.2s;white-space:nowrap}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:#a88749;transform:translateY(-1px)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--ink-deep)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--bronze)}
+.btn-lg{padding:15px 24px;font-size:15px;border-radius:13px}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:6px}
+.burger i{display:block;width:22px;height:2px;background:var(--ink);margin:5px 0}
+
+/* hero */
+.hero{background:linear-gradient(155deg,#202630 0%,#2B313B 55%,#1D222B 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(900px 420px at 85% 8%,rgba(184,150,88,.20),transparent 60%),
+  radial-gradient(600px 380px at 8% 92%,rgba(14,107,92,.16),transparent 65%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;
+  align-items:center;padding:88px 0 74px}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;
+  color:var(--gold-light);border:1px solid rgba(217,192,142,.35);border-radius:99px;padding:6px 14px;margin-bottom:22px}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--gold-light)}
+h1{font-size:clamp(38px,5vw,62px);line-height:1.22;font-weight:700;margin:0 0 20px;letter-spacing:-.02em}
+h1 em{color:var(--gold-light);font-style:normal}
+.lead{font-size:18px;line-height:1.95;color:#D7DCE3;max-width:620px;margin:0 0 30px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-note{font-size:13px;color:#9FA8B4;display:flex;gap:16px;flex-wrap:wrap}
+.hero-note span::before{content:"✓ ";color:var(--gold-light)}
+.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;
+  padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.28);backdrop-filter:blur(6px)}
+.hc-head{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#AEB6C1;
+  border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:14px;margin-bottom:6px}
+.hc-seal{background:var(--gold);color:#1F252E;border-radius:8px;padding:4px 9px;font-weight:700;font-size:11px}
+.hc-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.hc-row:last-of-type{border-bottom:0}
+.hc-row .num{width:26px;height:26px;border-radius:8px;background:rgba(184,150,88,.18);color:var(--gold-light);
+  display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+.hc-row b{font-size:14px;min-width:88px}
+.hc-row span{font-size:13px;color:#B8C0CB}
+.hc-foot{margin-top:10px;background:rgba(14,107,92,.22);border:1px solid rgba(120,190,175,.25);
+  border-radius:12px;padding:11px 13px;font-size:12px;color:#CFE8E2}
+
+/* stats */
+.stats{background:var(--ink);color:#fff;padding:26px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{display:block;font-size:30px;color:var(--gold-light);line-height:1.2}
+.stats span{font-size:13px;color:#B7BFCB}
+
+section{padding:84px 0}
+.eyebrow{color:var(--bronze);font-size:13px;font-weight:700;letter-spacing:.04em;margin-bottom:10px}
+h2{font-size:clamp(28px,3.4vw,42px);line-height:1.35;margin:0 0 14px;font-weight:700}
+.sub{color:var(--muted);font-size:16px;max-width:720px;margin:0 0 38px}
+
+/* compare */
+.compare{background:var(--paper)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.col{border:1px solid var(--line);border-radius:var(--r);padding:24px;background:var(--cream)}
+.col.ours{border-color:var(--gold);box-shadow:0 18px 44px rgba(184,150,88,.16);background:#FFFDF8;position:relative}
+.col .tag{font-size:11px;font-weight:700;color:#fff;background:var(--muted);border-radius:99px;padding:4px 11px;display:inline-block;margin-bottom:14px}
+.col.ours .tag{background:var(--gold)}
+.col h3{margin:0 0 6px;font-size:20px}
+.col p{font-size:13px;color:var(--muted);margin:0 0 16px}
+.col ul{list-style:none;padding:0;margin:0;font-size:14px}
+.col li{padding:8px 0 8px 24px;position:relative;border-top:1px solid rgba(228,222,210,.7)}
+.col li::before{content:"—";position:absolute;right:0;color:var(--bronze)}
+.col.ours li::before{content:"✓";color:var(--emerald);font-weight:700}
+
+/* features */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px;
+  transition:.25s;box-shadow:0 6px 18px rgba(43,49,59,.04)}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#D4C6A9}
+.icon{width:44px;height:44px;border-radius:12px;background:var(--cream);display:grid;place-items:center;margin-bottom:18px}
+.icon svg{width:23px;height:23px;stroke:var(--bronze)}
+.feature h3{font-size:18px;margin:0 0 8px}
+.feature p{font-size:14px;color:var(--muted);margin:0}
+
+/* steps */
+.steps{background:var(--ink);color:#fff}
+.steps .sub{color:#B8C0CB}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{border-top:1px solid rgba(217,192,142,.4);padding-top:22px}
+.step b{display:block;color:var(--gold-light);font-size:13px;margin-bottom:10px}
+.step h3{font-size:19px;margin:0 0 8px}
+.step p{font-size:14px;color:#B8C0CB;margin:0}
+
+/* segments */
+.segs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.seg{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center}
+.seg .circle{width:46px;height:46px;border-radius:50%;background:var(--cream);display:grid;place-items:center;
+  margin:0 auto 14px;color:var(--bronze);font-weight:700}
+.seg h3{font-size:16px;margin:0 0 6px}
+.seg p{font-size:13px;color:var(--muted);margin:0}
+
+/* security */
+.security{background:#EFEAE0}
+.sec-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.badges{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.badge{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+.badge strong{display:block;font-size:14px;margin-bottom:4px}
+.badge small{color:var(--muted);font-size:12px}
+
+/* quote */
+.quote{background:var(--paper)}
+.quote blockquote{margin:0;font-size:clamp(20px,2.4vw,28px);line-height:1.9;font-weight:500;max-width:900px}
+.quote .who{margin-top:22px;color:var(--muted);font-size:14px}
+.quote .who b{color:var(--ink)}
+
+/* pricing */
+.price{background:var(--cream)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column}
+.plan.hot{border:2px solid var(--gold);box-shadow:0 20px 50px rgba(184,150,88,.14);position:relative}
+.plan.hot::before{content:"الأكثر اختيارًا";position:absolute;top:-13px;right:24px;background:var(--gold);
+  color:#fff;font-size:11px;font-weight:700;padding:5px 12px;border-radius:99px}
+.plan h3{margin:0 0 6px;font-size:20px}
+.plan .desc{font-size:13px;color:var(--muted);margin:0 0 18px}
+.plan .amount{font-size:38px;font-weight:700;color:var(--ink);line-height:1.2}
+.plan .amount small{font-size:14px;font-weight:500;color:var(--muted)}
+.plan ul{list-style:none;padding:0;margin:20px 0 26px;font-size:14px;flex:1}
+.plan li{padding:7px 0 7px 24px;position:relative}
+.plan li::before{content:"✓";position:absolute;right:0;color:var(--emerald);font-weight:700}
+.plan .btn{width:100%}
+
+/* faq */
+.faq{background:var(--paper)}
+details{border-bottom:1px solid var(--line);padding:18px 4px}
+summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--bronze);font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);font-size:14px;margin:14px 0 4px;max-width:860px}
+
+/* final */
+.final{background:linear-gradient(140deg,#B89658,#967640);color:#fff;text-align:center}
+.final h2{color:#fff;margin-bottom:12px}
+.final p{color:#FBF3E4;max-width:640px;margin:0 auto 26px;font-size:16px}
+.final .btn-ghost{background:#fff;color:var(--bronze);border-color:transparent}
+
+footer{background:var(--ink-deep);color:#AEB6C1;padding:44px 0 28px;font-size:13px}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px;margin-bottom:30px}
+footer h4{color:#fff;font-size:14px;margin:0 0 12px}
+footer a{display:block;padding:4px 0}
+footer a:hover{color:var(--gold-light)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media(max-width:900px){
+  .hero .wrap,.sec-wrap{grid-template-columns:1fr;gap:34px;padding-top:60px}
+  .stats .wrap,.segs{grid-template-columns:repeat(2,1fr)}
+  .cols,.grid,.steps-grid,.plans{grid-template-columns:1fr}
+  .nav{display:none}.burger{display:block}
+  .nav.open{display:flex;position:absolute;top:66px;right:20px;left:20px;background:var(--paper);
+    flex-direction:column;padding:16px;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+  .cta-top .btn-ghost{display:none}
+}
+@media(max-width:520px){
+  .stats .wrap,.segs,.badges{grid-template-columns:1fr}
+  .wrap{width:calc(100% - 28px)}
+  h1{font-size:34px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="عضيد — الرئيسية">
+      <svg class="mark" viewBox="0 0 72 72" fill="none" aria-hidden="true">
+        <rect width="72" height="72" rx="22" fill="#2B313B"/>
+        <path d="M36 18L52 24V35C52 44.2 45.4 52.1 36 55C26.6 52.1 20 44.2 20 35V24L36 18Z" stroke="#B89658" stroke-width="3.2" stroke-linejoin="round"/>
+        <path d="M36 27V45" stroke="#F6F3EE" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M29 45H43" stroke="#B89658" stroke-width="3.2" stroke-linecap="round"/>
+      </svg>
+      <span>عضيد<small>نظام التشغيل القانوني</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="#platform">المنصة</a><a href="#features">المزايا</a><a href="#segments">لمن نحن</a>
+      <a href="#security">الأمان</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة</a>
+    </nav>
+    <div class="cta-top">
+      <a class="btn btn-ghost" href="#login">تسجيل الدخول</a>
+      <a class="btn btn-gold" href="#waitlist">ابدأ مجانًا</a>
+      <button class="burger" id="burger" type="button" aria-label="فتح القائمة" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="kicker"><i></i> منصة قانونية سعودية بالذكاء الاصطناعي</span>
+        <h1>قانونك كامل..<br>من <em>البحث</em> إلى <em>التوقيع</em></h1>
+        <p class="lead">ابحث في التشريعات والسوابق السعودية، راجع عقودك وفق معايير فريقك، صُغ بنودك، وأرسلها للتوقيع — من منصة واحدة تفهم نظامك وتتكلم لغتك.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold btn-lg" href="#waitlist">جرّب عضيد مجانًا</a>
+          <a class="btn btn-ghost btn-lg" href="#demo" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">احجز عرضًا توضيحيًا</a>
+        </div>
+        <div class="hero-note"><span>لا بطاقة ائتمان</span><span>إجابات موثقة بالمصادر</span><span>بياناتك لا تُستخدم للتدريب</span></div>
+      </div>
+      <div class="hero-card" aria-label="مس العمل في عضيد">
+        <div class="hc-head"><span>مساحة العمل · اليوم</span><span class="hc-seal">عضيد</span></div>
+        <div class="hc-row"><span class="num">١</span><b>اسأل</b><span>«حكم المادة ٧٧ من نظام العمل؟»</span></div>
+        <div class="hc-row"><span class="num">٢</span><b>راجع</b><span>عقد خدمات · ٣ ملاحظات مخاطر</span></div>
+        <div class="hc-row"><span class="num">٣</span><b>صُغ</b><span>بند بديل وفق دليل الفريق</span></div>
+        <div class="hc-row"><span class="num">٤</span><b>وقّع</b><span>أُرسل للطرف الآخر · بانتظار الاكتمال</span></div>
+        <div class="hc-foot">كل خطوة موثّقة.. وسجل تدقيق لا يُمحى.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="بأرقام التصميم">
+    <div class="wrap">
+      <div><b>٦</b><span>وحدات في منصة واحدة</span></div>
+      <div><b>٤</b><span>شرائح نخدمها من البداية</span></div>
+      <div><b>٠</b><span>بيانات عملاء تُستخدم للتدريب</span></div>
+      <div><b>١</b><span>مكان من السؤال إلى التوقيع</span></div>
+    </div>
+  </section>
+
+  <section class="compare" id="platform">
+    <div class="wrap">
+      <div class="eyebrow">المشكلة</div>
+      <h2>لماذا تتنقل بين أدوات كثيرة؟</h2>
+      <p class="sub">كل أداة تحل جزءًا فقط. النتيجة: وقت ضائع، ومعلومة مفقودة، ومسؤولية غير واضحة.</p>
+      <div class="cols">
+        <div class="col">
+          <span class="tag">أداة بحث</span><h3>تجد النظام.. وتتوقف</h3>
+          <p>قاعدة مستندات ممتازة، لكن العمل لا ينتهي عند الإجابة.</p>
+          <ul><li>لا تعرف ماذا تغيّر في عقدك</li><li>لا تكامل مع مستندات الفريق</li><li>لا توقيع ولا متابعة</li></ul>
+        </div>
+        <div class="col">
+          <span class="tag">أداة عقود</span><h3>تراجع العقد.. وتتوقف</h3>
+          <p>مراجعة ذكية، لكن السياق النظامي والسابقة القضائية غائبان.</p>
+          <ul><li>لا مصدر نظامي موثق بجانب البند</li><li>لا إشعارات بالتعديلات</li><li>لا بحث في السوابق</li></ul>
+        </div>
+        <div class="col ours">
+          <span class="tag">عضيد</span><h3>تكمل العمل.. حتى النهاية</h3>
+          <p>من السؤال النظامي إلى العقد الموقّع، في مسار واحد متصل.</p>
+          <ul><li>بحث موثق + مراجعة بمعيار الفريق</li><li>صياغة وتوقيع ومتابعة</li><li>سجل تدقيق وإشعارات فورية</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="eyebrow">المنصة</div>
+      <h2>ست وحدات.. لا تحتاج غيرها</h2>
+      <p class="sub">صممنا عضيد ليغنيك عن تعدد الأدوات، مع بقاء المحامي صاحب القرار في كل خطوة.</p>
+      <div class="grid">
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div><h3>البحث القانوني</h3><p>أنظمة ولوائح وسوابق وتعاميم، مربوطة ببعضها، وكل إجابة تعود بمصدرها.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 3 4 6v6c0 4.4 3.4 8 8 9 4.6-1 8-4.6 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>مراجعة العقود</h3><p>تنبيه المخاطر، وبنود بديلة، ومقارنة واضحة وفق «دليل عمل» فريقك.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 20h16M6 16l9-9 3 3-9 9H6v-3Z"/><path d="m14 7 3 3"/></svg></div><h3>الصياغة الذكية</h3><p>مسودة من قوالبك المعتمدة، بندًا ببند، بصياغة قانونية سعودية.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M5 4h11l3 3v13H5z"/><path d="M8 12h8M8 16h5M8 8h4"/></svg></div><h3>التوقيع الإلكتروني</h3><p>أرسل العقد وتابع اكتماله داخل المنصة، برصيد مشترك بين أعضاء الفريق.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 11h5M18.5 8.5v5"/></svg></div><h3>الفرق والطلبات</h3><p>طلب واحد، مسؤول، أولوية، موعد، وسجل كامل — بلا ضياع في البريد والواتساب.</p></article>
+        <article class="feature"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>التطبيق والإشعارات</h3><p>أي تحديث على نظام سعودي يصلك فورًا على الجوال، مع رابط التعديل بالضبط.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps">
+    <div class="wrap">
+      <div class="eyebrow" style="color:var(--gold-light)">كيف يعمل</div>
+      <h2>ثلاث خطوات.. والباقي علينا</h2>
+      <p class="sub">لا تحتاج تغيير طريقة عملك. عضيد يدخل حيث تعمل اليوم.</p>
+      <div class="steps-grid">
+        <div class="step"><b>٠١ — ابدأ</b><h3>ارفع سؤالك أو عقدك</h3><p>اكتب بالعربية كما تسأل زميلك، أو ارفع مستندًا من وورد أو Drive.</p></div>
+        <div class="step"><b>٠٢ — راجع</b><h3>احصل على إجابة بمصدر</h3><p>كل نتيجة مرفقة بالمادة أو السابقة، مع توضيح ما الذي تغيّر ولماذا.</p></div>
+        <div class="step"><b>٠٣ — أنهِ العمل</b><h3>عدّل، وافق، ووقّع</h3><p>طبّق البند البديل، أرسل للاعتماد، ثم تابع التوقيع حتى الاكتمال.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="segments">
+    <div class="wrap">
+      <div class="eyebrow">لمن نحن</div>
+      <h2>صممنا لتكون سندًا للجميع</h2>
+      <p class="sub">من الإدارة القانونية في شركة، إلى مكتب محاماة، إلى جهة حكومية، إلى منشأة صغيرة تبدأ الآن.</p>
+      <div class="segs">
+        <div class="seg"><div class="circle">١</div><h3>الإدارات القانونية</h3><p>طلبات منظمة وعقود بمعيار واحد.</p></div>
+        <div class="seg"><div class="circle">٢</div><h3>مكاتب المحاماة</h3><p>بحث أسرع وصياغة متسقة وربح أعلى.</p></div>
+        <div class="seg"><div class="circle">٣</div><h3>الجهات الحكومية</h3><p>امتثال وسجل تدقيق وسيادة بيانات.</p></div>
+        <div class="seg"><div class="circle">٤</div><h3>المنشآت الصغيرة</h3><p>ابدأ مجانًا، وكبر متى احتجت.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="security" id="security">
+    <div class="wrap sec-wrap">
+      <div>
+        <div class="eyebrow">الأمان والامتثال</div>
+        <h2>ثقة تُبنى قبل أي عقد</h2>
+        <p class="sub">بياناتك القانونية حساسة. لذلك نعاملها كأنها بياناتنا: تشفير، عزل، سجل تدقيق، وسيادة داخل المملكة. نعمل على استكمال شهاداتنا المعلنة تباعًا — ولن نذكر شهادة قبل حصولها.</p>
+        <a class="btn btn-ink" href="#security-details">تفاصيل الأمان والامتثال</a>
+      </div>
+      <div class="badges">
+        <div class="badge"><strong>تشفير AES-256</strong><small>أثناء التخزين والنقل</small></div>
+        <div class="badge"><strong>سياسة عدم التدريب</strong><small>بياناتك لا تُدرّب نماذج</small></div>
+        <div class="badge"><strong>سجل تدقيق</strong><small>لكل تعديل وتوقيع</small></div>
+        <div class="badge"><strong>العزل متعدد المستأجرين</strong><small>بيانات كل عميل منفصلة</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap">
+      <div class="eyebrow">فلسفتنا</div>
+      <blockquote>«الذكاء الذي لا يخبرك بمصدره.. لا يصلح أن يوقع عنه المحامي.»</blockquote>
+      <div class="who"><b>فريق عضيد</b> — كل إجابة عندنا تبدأ من مادة نظامية وتنتهي عند قرارك أنت.</div>
+    </div>
+  </section>
+
+  <section class="price" id="pricing">
+    <div class="wrap">
+      <div class="eyebrow" style="text-align:center">الأسعار</div>
+      <h2 style="text-align:center">ابدأ صغيرًا.. وتوسّع بثقة</h2>
+      <p class="sub" style="text-align:center;margin-inline:auto">أسعار انطلاق قابلة للتعديل قبل الإطلاق الرسمي. لا رسوم خفية، ولا عقود إلزامية.</p>
+      <div class="plans">
+        <div class="plan"><h3>مجاني</h3><p class="desc">للتجربة والأفراد</p><div class="amount">٠ <small>ر.س / شهر</small></div>
+          <ul><li>بحث أساسي محدود</li><li>٣ مراجعات عقود شهريًا</li><li>مصدر واحد لكل إجابة</li></ul>
+          <a class="btn btn-ghost" href="#waitlist">ابدأ مجانًا</a></div>
+        <div class="plan hot"><h3>احترافي</h3><p class="desc">للمحامي والشركة الصغيرة</p><div class="amount">١٩٩ <small>ر.س / شهر</small></div>
+          <ul><li>بحث موسّع في السوابق والتعاميم</li><li>مراجعة وصياغة غير محدودة</li><li>توقيع إلكتروني مدمج</li><li>تطبيق موبايل وإشعارات</li></ul>
+          <a class="btn btn-gold" href="#waitlist">جرّب ١٤ يومًا</a></div>
+        <div class="plan"><h3>فرق ومؤسسات</h3><p class="desc">للإدارات القانونية والجهات</p><div class="amount">حسب <small>عدد المستخدمين</small></div>
+          <ul><li>دليل عمل مخصص للفريق</li><li>أدوار وصلاحيات وسجل تدقيق</li><li>SSO وتكاملات مع Drive وWord</li><li>مدير حساب ودعم مخصص</li></ul>
+          <a class="btn btn-ink" href="#demo">تواصل معنا</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="eyebrow">الأسئلة الشائعة</div>
+      <h2>قبل أن تسألنا.. اسأل هنا</h2>
+      <details><summary>هل تُستخدم مستنداتي في تدريب الذكاء الاصطناعي؟</summary><p>لا. سياستنا «عدم التدريب» صارمة: مستنداتك واستشاراتك لا تُستخدم لتدريب أي نموذج، عام أو خاص بك.</p></details>
+      <details><summary>هل الإجابات قانونية موثوقة؟</summary><p>عضيد أداة مساعدة للمحامي والباحث القانوني، لا بديل عن الاستشارة. كل إجابة مرفقة بمصدرها النظامي، والقرار النهائي يبقى لك.</p></details>
+      <details><summary>هل أحتاج تغيير برامجي الحالية؟</summary><p>لا. تعمل مراجعة العقود داخل وورد، ويمكن ربط المستندات من Drive وSharePoint. عضيد يكمل ما تستخدمه لا يستبدله.</p></details>
+      <details><summary>كيف يعمل التوقيع الإلكتروني؟</summary><p>التوقيع مدمج في مسار العمل: تجهّز العقد، ترسله للطرف الآخر، وتتابع الحالة حتى الاكتمال — برصيد مشترك للفريق.</p></details>
+      <details><summary>متى تتوفر الشهادات والتراخيص؟</summary><p>نعمل على استكمال متطلبات سدايا وNDMO وISO تباعًا. نعلن عن كل شهادة فور حصولها، ولا نعرض ما لم نحصل عليه فعليًا.</p></details>
+    </div>
+  </section>
+
+  <section class="final" id="waitlist">
+    <div class="wrap">
+      <h2>خلّي عضيد سندك القانوني</h2>
+      <p>انضم إلى قائمة المنتظرين، ونخبرك أولًا عند إتاحة المنصة والتطبيق.</p>
+      <a class="btn btn-ghost btn-lg" href="mailto:hello@adeed.sa?subject=انضمام%20لقائمة%20عضيد">انضم الآن</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h4>عضيد</h4><p>نظام التشغيل القانوني للمملكة. من البحث إلى التوقيع، في مكان واحد.</p></div>
+      <div><h4>المنصة</h4><a href="#features">المزايا</a><a href="#pricing">الأسعار</a><a href="#security">الأمان</a></div>
+      <div><h4>الشركة</h4><a href="#about">من نحن</a><a href="#demo">تواصل معنا</a><a href="#waitlist">قائمة المنتظرين</a></div>
+      <div><h4>الموارد</h4><a href="#faq">الأسئلة الشائعة</a><a href="#demo">احجز عرضًا</a><a href="#login">تسجيل الدخول</a></div>
+    </div>
+    <div class="foot-bottom"><span>© ٢٠٢٦ عضيد. جميع الحقوق محفوظة.</span><span>صُنع في المملكة العربية السعودية 🇸🇦</span></div>
+  </div>
+</footer>
+
+<script>
+  const burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',()=>{
+    const open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',String(open));
+  });
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    nav.classList.remove('open');burger.setAttribute('aria-expanded','false');
+  }));
+</script>
+</body>
+</html>
